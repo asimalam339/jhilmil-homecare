@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "fullName": "Eleanor Vance",
+    "age": 78,
+    "typeOfCare": "Elder Care",
+    "status": "Active",
+    "nextVisit": "2025-12-15",
+    "caregiver": "Sarah Jenkins",
+    "notes": "Needs assistance with morning routine and medication reminders."
+  },
+  {
+    "id": 2,
+    "fullName": "Marcus Chen",
+    "age": 45,
+    "typeOfCare": "Post-Surgery",
+    "status": "Inactive",
+    "nextVisit": "N/A",
+    "caregiver": "Michael Davies",
+    "notes": "Completed 6 weeks of PT. Discharged. Follow-up call scheduled."
+  },
+  {
+    "id": 3,
+    "fullName": "Lila Singh",
+    "age": 32,
+    "typeOfCare": "Physiotherapy",
+    "status": "Active",
+    "nextVisit": "2025-12-12",
+    "caregiver": "Dr. Rohit Sharma",
+    "notes": "Focusing on lower back strength exercises. Weekly visits required."
+  },
+  {
+    "id": 4,
+    "fullName": "David Brown",
+    "age": 91,
+    "typeOfCare": "Elder Care",
+    "status": "Active",
+    "nextVisit": "2025-12-18",
+    "caregiver": "Jessica Lee",
+    "notes": "Requires nightly supervision and fluid intake tracking."
+  },
+  {
+    "id": 5,
+    "fullName": "Sofia Perez",
+    "age": 55,
+    "typeOfCare": "General Care",
+    "status": "Active",
+    "nextVisit": "2025-12-14",
+    "caregiver": "Carlos Ramirez",
+    "notes": "Standard wellness check. Bi-weekly visits."
+  }
+]

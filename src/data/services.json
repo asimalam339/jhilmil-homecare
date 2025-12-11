@@ -1,0 +1,34 @@
+[
+  {
+    "id": "s1",
+    "name": "Elderly Companion Care",
+    "description": "Personal assistance, social activities, and safety monitoring for seniors.",
+    "duration": "2-4 Hour Visits",
+    "cost": "$100 - $250",
+    "category": "Popular"
+  },
+  {
+    "id": "s2",
+    "name": "Skilled Nursing Visit",
+    "description": "Wound care, medication administration, and vital signs monitoring by an RN.",
+    "duration": "45 Minute Visit",
+    "cost": "$150 - $350",
+    "category": "Recommended"
+  },
+  {
+    "id": "s3",
+    "name": "Post-Operative Recovery",
+    "description": "Short-term care focusing on recovery post-surgery, mobility and dressing changes.",
+    "duration": "Daily or Bi-weekly",
+    "cost": "$200 - $400",
+    "category": "All"
+  },
+  {
+    "id": "s4",
+    "name": "Specialized Physiotherapy",
+    "description": "Tailored physical therapy sessions for mobility and strength restoration.",
+    "duration": "1 Hour Session",
+    "cost": "$120 - $180",
+    "category": "Popular"
+  }
+]
